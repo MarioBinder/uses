@@ -6,6 +6,10 @@
 - Foot terminal with Bash
 - Firefox (default) and Chromium
 
+### Application hosting
+
+- Debian GNU/Linux 12 (bookworm) on x86_64 at Work
+
 ### Omarchy tools
 
 - [mbinder.desktop](https://github.com/MarioBinder/mbinder.desktop) for switching between home and work monitor layouts
@@ -22,17 +26,13 @@
 - Git, Lazygit, GitHub and Gitea
 - TeamCity for CI/CD
 
-### Work & Application hosting
-
-- Confluence and Jira
-- Debian GNU/Linux 12 (bookworm) on x86_64
-
 ## Apps
 
 - Obsidian for notes and documentation
 - Superwhisper for dictation
 - Remmina for remote desktop
 - Microsoft Teams and Telegram
+- Confluence and Jira
 
 ## Hardware
 

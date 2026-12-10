@@ -33,5 +33,6 @@
 - [ASUS ROG Strix SCAR 18 (G835LR) specs](specs.md)
 - Two 32-inch ViewSonic VA3209 QHD monitors (2560 × 1440 at 75 Hz) and one 1080p monitor at 60 Hz
 - ThinkPad Hybrid USB-C with USB-A Dock
+- DisplayLink USB 3.0 dock (reported as `USB3.0 5K Graphic Docking`)
 - [Keychron K5 Version 2](https://www.keychron.com/products/keychron-k5-qmk-wireless-mechanical-keyboard-version-2)
 - TT 4K Webcam, Q9-1 USB microphone and Ultimea Poseidon M60 Boom soundbar

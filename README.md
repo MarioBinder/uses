@@ -1,50 +1,39 @@
-# Uses 
+# Uses
 
-## Develoment
-- vscode
-	- panda theme
-	- c/c++ Extension pack
-- visual studio 2019
-	- resharper
-- visual studio 2022 preview
+## Desktop
 
-## Editors
-- sublime text 3
-- obsidian
+- [Omarchy](https://omarchy.org/) (Arch Linux) with Hyprland on Wayland
+- Foot terminal with Bash
+- Firefox (default) and Chromium
 
-## Apps & Tools
-- Miro
-- Jira
-- Confluence
+### Omarchy tools
 
-- Slack
-- Zoom
+- [mbinder.desktop](https://github.com/MarioBinder/mbinder.desktop) for switching between home and work monitor layouts
+- [mbinder.dock](https://github.com/MarioBinder/mbinder.dock) for floating workspaces
+- [mbinder.heise-alerts](https://github.com/MarioBinder/mbinder.heise-alerts) for Heise Security Alerts
+- [mbinder.mouse-jiggler](https://github.com/MarioBinder/mbinder.mouse-jiggler) in the Omarchy bar
 
-- f.lux
-- screenpresso
-- Beeftext
-- 7-zip
-- Cygwin
-- Powershell
-- mRemoteNG
-- XSplit VCam
+## Development
+
+- Visual Studio Code with the Omarchy theme
+- C# and .NET for application development
+- C++ and QML for Omarchy desktop tools
+- Bash and Python for scripts
+- Git, Lazygit and GitHub
+
+## Apps
+
+- Obsidian for notes and documentation
+- Superwhisper for dictation
+- Remmina for remote desktop
+- Microsoft Teams and Telegram
 
 ## Hardware
-- SCHENKER COMPACT 15 - 15.6" Full HD IPS
-- Windows 10 Pro
-- i7-9750H CPU @2.60GHz
-- 2x 32 GB (64GB) DDR4-2666 Samsung 
-- 2x 2 TB M.2 Samsung 970 EVO Plus 
-- Killer Wireless-AC 1550
-- NVIDIA GeForce GTX 1660 Ti | 6 GB GDDR6
 
-- ROCCAT VULCAN 
-- ROCCAT KONE
-- Koolertron - programmable keypad
-
-- 2x 27" BENQ LED GL2750H (old but gold)
-
-## Misc
-- SONY WH-1000XM3
-- IPad Pro 12"
-- Iphone SE
+- [ASUS ROG Strix SCAR 18 (G835LR)](https://rog.asus.com/us/laptops/rog-strix/rog-strix-scar-18-2025/spec/) with an Intel Core Ultra 9 275HX and an NVIDIA GeForce RTX 5070 Ti Laptop GPU
+- 64 GB RAM and two 2 TB Samsung 970 EVO Plus NVMe drives
+- 18-inch built-in display (2560 × 1600 at 240 Hz)
+- Two 32-inch ViewSonic VA3209 QHD monitors (2560 × 1440 at 75 Hz) and one 1080p monitor at 60 Hz
+- ThinkPad Hybrid USB-C with USB-A Dock
+- [Keychron K5 Version 2](https://www.keychron.com/products/keychron-k5-qmk-wireless-mechanical-keyboard-version-2)
+- TT 4K Webcam, Q9-1 USB microphone and Ultimea Poseidon M60 Boom soundbar

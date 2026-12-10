@@ -11,7 +11,6 @@
 - [mbinder.desktop](https://github.com/MarioBinder/mbinder.desktop) for switching between home and work monitor layouts
 - [mbinder.dock](https://github.com/MarioBinder/mbinder.dock) for floating workspaces
 - [mbinder.heise-alerts](https://github.com/MarioBinder/mbinder.heise-alerts) for Heise Security Alerts
-- [mbinder.mouse-jiggler](https://github.com/MarioBinder/mbinder.mouse-jiggler) in the Omarchy bar
 
 ## Development
 

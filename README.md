@@ -19,7 +19,8 @@
 - C++ and QML for Omarchy desktop tools
 - Bash and Python for scripts
 - PostgreSQL and pgAdmin
-- Git, Lazygit and GitHub
+- Git, Lazygit, GitHub and Gitea
+- TeamCity for CI/CD
 
 ## Apps
 
@@ -28,6 +29,14 @@
 - Remmina for remote desktop
 - Microsoft Teams and Telegram
 
+## Work
+
+- Confluence and Jira
+
+### Application hosting
+
+The apps I develop for work run on Debian GNU/Linux 12 (bookworm) on x86_64.
+
 ## Hardware
 
 - [ASUS ROG Strix SCAR 18 (G835LR) specs](specs.md)
@@ -35,4 +44,6 @@
 - ThinkPad Hybrid USB-C with USB-A Dock
 - DisplayLink USB 3.0 dock (reported as `USB3.0 5K Graphic Docking`)
 - [Keychron K5 Version 2](https://www.keychron.com/products/keychron-k5-qmk-wireless-mechanical-keyboard-version-2)
-- TT 4K Webcam, Q9-1 USB microphone and Ultimea Poseidon M60 Boom soundbar
+- [Redragon Vampire Elite M686](https://redragonshop.com/products/vampire-elite-m686) mouse
+- [Ultimea Poseidon M60 Boom](https://support.ultimea.com/hc/en-us/sections/48372800835993-Poseidon-M60-Boom) soundbar
+- TT 4K Webcam and Q9-1 USB microphone

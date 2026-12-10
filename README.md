@@ -8,11 +8,12 @@
 
 ### Application hosting
 
-- Debian GNU/Linux 12 (bookworm) on x86_64 at Work
+- Debian GNU/Linux 12 (bookworm) and nginx on x86_64 at Work
+- Windows Server and IIS
 
 ### Omarchy tools
 
-- [mbinder.desktop](https://github.com/MarioBinder/mbinder.desktop) for switching between home and work monitor layouts
+- [mbinder.desktop](https://github.com/MarioBinder/mbinder.desktop) brings Windows-inspired display settings to Omarchy and Hyprland, with profiles for monitor layouts
 - [mbinder.dock](https://github.com/MarioBinder/mbinder.dock) for floating workspaces
 - [mbinder.heise-alerts](https://github.com/MarioBinder/mbinder.heise-alerts) for Heise Security Alerts
 

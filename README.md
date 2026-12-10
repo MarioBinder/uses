@@ -29,13 +29,11 @@
 - Remmina for remote desktop
 - Microsoft Teams and Telegram
 
-## Work
+
+### Work & Application hosting
 
 - Confluence and Jira
-
-### Application hosting
-
-The apps I develop for work run on Debian GNU/Linux 12 (bookworm) on x86_64.
+- Debian GNU/Linux 12 (bookworm) on x86_64
 
 ## Hardware
 

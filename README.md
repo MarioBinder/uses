@@ -19,7 +19,7 @@
 
 ## Development
 
-- Visual Studio Code with the Omarchy theme
+- Visual Studio Code with the Omarchy theme and [Monoid](https://github.com/larsenwork/monoid)
 - C# and .NET for application development
 - C++ and QML for Omarchy desktop tools
 - Bash and Python for scripts
